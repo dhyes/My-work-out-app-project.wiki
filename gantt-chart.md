@@ -27,8 +27,11 @@ gantt
 
     %% 5. 데이터 영구화 (p4_task2가 끝나고 시작)
     section 5. 데이터 영구화
-    데이터 저장 (SharedPreferences) (5.0) :p5_task1, after p4_task2, 2d
-    자정 초기화 로직 (5.1)         :p5_task2, after p5_task1, 2d
+    데이터 저장 (SharedPreferences) (5.0) :p5_task1, after p4_task2, 1d
+    자정 초기화 로직 (5.1)         :p5_task2, after p4_task2, 1d
 
     %% 6. 커뮤니티 및 챌린지
     section 6. 사용자 커뮤니티 및 챌린지
+    로그인 ui (6.0):p6_task1, after p5_task1, 2d
+    로그인 데이터(6.1):p6_task2, after p5_task1, 3d
+
