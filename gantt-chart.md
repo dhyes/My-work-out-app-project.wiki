@@ -35,4 +35,4 @@ gantt
     로그인 ui (6.0):p6_task1, after p5_task1, 2d
     로그인 데이터(6.1):p6_task2, after p5_task1, 3d
     커뮤니티 기능(6.2):p6_task3, after p6_task2,3d
-
+    챌린지 기능(6.3):p6_task4, after p6_task3,3d
