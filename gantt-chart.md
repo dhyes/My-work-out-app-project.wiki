@@ -38,5 +38,5 @@ gantt
     챌린지 기능(6.3):p6_task4, after p6_task3,3d
 
     %% 7. 커뮤니티 및 챌린지
-    커뮤니티 기능_2(7.1):p7_task1, after p6_task4,,3d
-    챌린지 기능_2(7.2):p7_task2, after p6_task4,3d
+    커뮤니티 기능_2(7.1):p7_task1, after p6_task4,4d
+    챌린지 기능_2(7.2):p7_task2, after p7_task1,3d
